@@ -1,0 +1,11 @@
+SupplyMind AI - Standalone Purchase Order
+PO Number: PO-2026-101
+Supplier: ABC Industrial Supplies
+Warehouse: Central Warehouse
+Order Date: 10-Aug-2026
+Expected Delivery Date: 20-Aug-2026
+
+Products
+PRD-1001 Steel Bolts 100 50
+PRD-1002 Industrial Bearings 20 750
+PRD-1003 Safety Gloves 50 120

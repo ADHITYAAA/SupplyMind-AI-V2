@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 550" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <rect width="950" height="550" fill="#0b1120"/>
+  <text x="475" y="38" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">USE CASE DIAGRAM: SUPPLYMIND AI SYSTEM</text>
+
+  <!-- System Boundary Box -->
+  <rect x="240" y="65" width="470" height="460" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="475" y="95" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="1">SUPPLYMIND AI SYSTEM BOUNDARY</text>
+
+  <g transform="translate(475, 135)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Upload &amp; Ingest Multi-Format Documents</text>
+  </g>
+
+  <g transform="translate(475, 190)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Automated OCR &amp; Entity Extraction</text>
+  </g>
+
+  <g transform="translate(475, 245)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Counterpart Document Auto-Linking</text>
+  </g>
+
+  <g transform="translate(475, 300)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Explore Force-Directed Supply Graph Topology</text>
+  </g>
+
+  <g transform="translate(475, 355)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Execute Conversational Procurement Queries</text>
+  </g>
+
+  <g transform="translate(475, 410)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Perform Deterministic Spend &amp; Stock Aggregations</text>
+  </g>
+
+  <g transform="translate(475, 465)">
+    <ellipse cx="0" cy="0" rx="180" ry="22" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="0" y="5" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">Export Audit Summaries &amp; PDF Reports</text>
+  </g>
+
+  <!-- Actor 1: Procurement Manager (Left) -->
+  <g transform="translate(90, 160)">
+    <circle cx="30" cy="20" r="16" fill="#38bdf8"/>
+    <line x1="30" y1="36" x2="30" y2="70" stroke="#38bdf8" stroke-width="3"/>
+    <line x1="10" y1="50" x2="50" y2="50" stroke="#38bdf8" stroke-width="3"/>
+    <line x1="30" y1="70" x2="10" y2="100" stroke="#38bdf8" stroke-width="3"/>
+    <line x1="30" y1="70" x2="50" y2="100" stroke="#38bdf8" stroke-width="3"/>
+    <text x="30" y="125" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Procurement</text>
+    <text x="30" y="142" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Manager</text>
+  </g>
+
+  <!-- Actor 2: Warehouse & Logistics Operator (Left Bottom) -->
+  <g transform="translate(90, 360)">
+    <circle cx="30" cy="20" r="16" fill="#34d399"/>
+    <line x1="30" y1="36" x2="30" y2="70" stroke="#34d399" stroke-width="3"/>
+    <line x1="10" y1="50" x2="50" y2="50" stroke="#34d399" stroke-width="3"/>
+    <line x1="30" y1="70" x2="10" y2="100" stroke="#34d399" stroke-width="3"/>
+    <line x1="30" y1="70" x2="50" y2="100" stroke="#34d399" stroke-width="3"/>
+    <text x="30" y="125" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Logistics &amp; Dock</text>
+    <text x="30" y="142" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Operator</text>
+  </g>
+
+  <!-- Actor 3: Finance & Accounts Auditor (Right) -->
+  <g transform="translate(820, 240)">
+    <circle cx="30" cy="20" r="16" fill="#fbbf24"/>
+    <line x1="30" y1="36" x2="30" y2="70" stroke="#fbbf24" stroke-width="3"/>
+    <line x1="10" y1="50" x2="50" y2="50" stroke="#fbbf24" stroke-width="3"/>
+    <line x1="30" y1="70" x2="10" y2="100" stroke="#fbbf24" stroke-width="3"/>
+    <line x1="30" y1="70" x2="50" y2="100" stroke="#fbbf24" stroke-width="3"/>
+    <text x="30" y="125" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Finance &amp; AP</text>
+    <text x="30" y="142" font-size="13" font-weight="700" fill="#f1f5f9" text-anchor="middle">Auditor</text>
+  </g>
+
+  <!-- Association Lines -->
+  <line x1="145" y1="200" x2="295" y2="135" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="200" x2="295" y2="300" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="200" x2="295" y2="355" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="200" x2="295" y2="410" stroke="#64748b" stroke-width="1.5"/>
+
+  <line x1="145" y1="400" x2="295" y2="135" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="400" x2="295" y2="190" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="400" x2="295" y2="245" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="145" y1="400" x2="295" y2="300" stroke="#64748b" stroke-width="1.5"/>
+
+  <line x1="820" y1="280" x2="655" y2="135" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="820" y1="280" x2="655" y2="245" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="820" y1="280" x2="655" y2="355" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="820" y1="280" x2="655" y2="410" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="820" y1="280" x2="655" y2="465" stroke="#64748b" stroke-width="1.5"/>
+</svg>

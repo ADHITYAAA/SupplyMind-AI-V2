@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 480" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <linearGradient id="gradCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="gradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="gradIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="gradEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="950" height="480" fill="#0b1120"/>
+  
+  <text x="475" y="45" font-size="22" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="1">SUPPLYMIND AI - HIGH-LEVEL CONCEPTUAL WORKFLOW</text>
+  <text x="475" y="70" font-size="13" fill="#94a3b8" text-anchor="middle">Autonomous Ingestion, Multi-Store Knowledge Projection, Hybrid GraphRAG &amp; Deterministic Copilot</text>
+
+  <!-- Step 1: Ingestion -->
+  <g transform="translate(40, 110)" filter="url(#shadow)">
+    <rect width="180" height="300" rx="12" fill="url(#gradCard)" stroke="#38bdf8" stroke-width="2"/>
+    <rect width="180" height="45" rx="12" fill="url(#gradBlue)" opacity="0.2"/>
+    <text x="90" y="30" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">1. MULTI-FORMAT INPUT</text>
+    
+    <rect x="20" y="65" width="140" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="90" font-size="12" font-weight="600" fill="#f1f5f9">Invoices (PDF/IMG)</text>
+    
+    <rect x="20" y="115" width="140" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="140" font-size="12" font-weight="600" fill="#f1f5f9">Purchase Orders</text>
+    
+    <rect x="20" y="165" width="140" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="190" font-size="12" font-weight="600" fill="#f1f5f9">Bills of Lading / Ship</text>
+
+    <rect x="20" y="215" width="140" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="35" y="240" font-size="12" font-weight="600" fill="#f1f5f9">Spreadsheets / CSV</text>
+    
+    <text x="90" y="280" font-size="11" fill="#64748b" text-anchor="middle">SHA-256 Deduplication</text>
+  </g>
+
+  <!-- Arrow 1 to 2 -->
+  <polygon points="265,255 275,260 265,265" fill="#38bdf8"/>
+  <path d="M 220 260 L 265 260" stroke="#38bdf8" stroke-width="3"/>
+
+  <!-- Step 2: Extraction & OCR -->
+  <g transform="translate(280, 110)" filter="url(#shadow)">
+    <rect width="180" height="300" rx="12" fill="url(#gradCard)" stroke="#818cf8" stroke-width="2"/>
+    <rect width="180" height="45" rx="12" fill="url(#gradIndigo)" opacity="0.2"/>
+    <text x="90" y="30" font-size="14" font-weight="700" fill="#818cf8" text-anchor="middle">2. PARSING &amp; OCR</text>
+
+    <rect x="15" y="65" width="150" height="50" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="90" y="88" font-size="12" font-weight="600" fill="#c7d2fe" text-anchor="middle">Parser Factory</text>
+    <text x="90" y="104" font-size="10" fill="#94a3b8" text-anchor="middle">PDF, Word, Excel, CSV</text>
+
+    <rect x="15" y="125" width="150" height="50" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="90" y="148" font-size="12" font-weight="600" fill="#c7d2fe" text-anchor="middle">Tesseract.js OCR</text>
+    <text x="90" y="164" font-size="10" fill="#94a3b8" text-anchor="middle">LSTM Image Digitization</text>
+
+    <rect x="15" y="185" width="150" height="50" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="90" y="208" font-size="12" font-weight="600" fill="#c7d2fe" text-anchor="middle">Entity Extraction</text>
+    <text x="90" y="224" font-size="10" fill="#94a3b8" text-anchor="middle">Regex &amp; Heuristics</text>
+
+    <rect x="15" y="245" width="150" height="45" rx="6" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+    <text x="90" y="265" font-size="11" font-weight="700" fill="#a5b4fc" text-anchor="middle">Counterpart Detection</text>
+    <text x="90" y="280" font-size="9" fill="#c7d2fe" text-anchor="middle">Automatic Link Inference</text>
+  </g>
+
+  <!-- Arrow 2 to 3 -->
+  <polygon points="475,255 485,260 475,265" fill="#818cf8"/>
+  <path d="M 460 260 L 475 260" stroke="#818cf8" stroke-width="3"/>
+
+  <!-- Step 3: Polyglot Persistence -->
+  <g transform="translate(490, 110)" filter="url(#shadow)">
+    <rect width="190" height="300" rx="12" fill="url(#gradCard)" stroke="#34d399" stroke-width="2"/>
+    <rect width="190" height="45" rx="12" fill="url(#gradEmerald)" opacity="0.2"/>
+    <text x="95" y="30" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">3. DUAL-STORE SYNC</text>
+
+    <rect x="15" y="65" width="160" height="60" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+    <text x="95" y="88" font-size="12" font-weight="700" fill="#6ee7b7" text-anchor="middle">Neo4j Property Graph</text>
+    <text x="95" y="104" font-size="10" fill="#a7f3d0" text-anchor="middle">Topology: Supplier-PO-Inv</text>
+    <text x="95" y="118" font-size="10" fill="#a7f3d0" text-anchor="middle">Multi-Hop Path Traversal</text>
+
+    <rect x="15" y="135" width="160" height="60" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+    <text x="95" y="158" font-size="12" font-weight="700" fill="#6ee7b7" text-anchor="middle">Qdrant Vector DB</text>
+    <text x="95" y="174" font-size="10" fill="#a7f3d0" text-anchor="middle">768-D Gemini Embeddings</text>
+    <text x="95" y="188" font-size="10" fill="#a7f3d0" text-anchor="middle">Cosine Passage Retrieval</text>
+
+    <rect x="15" y="205" width="160" height="60" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+    <text x="95" y="228" font-size="12" font-weight="700" fill="#6ee7b7" text-anchor="middle">MongoDB Ledger</text>
+    <text x="95" y="244" font-size="10" fill="#a7f3d0" text-anchor="middle">Transactional Schemas &amp;</text>
+    <text x="95" y="258" font-size="10" fill="#a7f3d0" text-anchor="middle">Deterministic Aggregations</text>
+  </g>
+
+  <!-- Arrow 3 to 4 -->
+  <polygon points="695,255 705,260 695,265" fill="#34d399"/>
+  <path d="M 680 260 L 695 260" stroke="#34d399" stroke-width="3"/>
+
+  <!-- Step 4: Hybrid GraphRAG Copilot -->
+  <g transform="translate(710, 110)" filter="url(#shadow)">
+    <rect width="200" height="300" rx="12" fill="url(#gradCard)" stroke="#f59e0b" stroke-width="2"/>
+    <rect width="200" height="45" rx="12" fill="#f59e0b" opacity="0.2"/>
+    <text x="100" y="30" font-size="14" font-weight="700" fill="#fbbf24" text-anchor="middle">4. HYBRID GRAPHRAG</text>
+
+    <rect x="15" y="65" width="170" height="50" rx="6" fill="#1e293b" stroke="#d97706" stroke-width="1"/>
+    <text x="100" y="87" font-size="11" font-weight="700" fill="#fde68a" text-anchor="middle">BusinessQueryService</text>
+    <text x="100" y="103" font-size="10" fill="#fde047" text-anchor="middle">Deterministic Spend Sums</text>
+
+    <rect x="15" y="125" width="170" height="50" rx="6" fill="#1e293b" stroke="#d97706" stroke-width="1"/>
+    <text x="100" y="147" font-size="11" font-weight="700" fill="#fde68a" text-anchor="middle">GraphRAG Fusion</text>
+    <text x="100" y="163" font-size="10" fill="#fde047" text-anchor="middle">Vector + Provenance Map</text>
+
+    <rect x="15" y="185" width="170" height="65" rx="6" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+    <text x="100" y="207" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">Gemini 3.5 Flash Copilot</text>
+    <text x="100" y="223" font-size="10" fill="#fed7aa" text-anchor="middle">Audit-Grounded Reasoning</text>
+    <text x="100" y="238" font-size="10" fill="#fed7aa" text-anchor="middle">Zero Hallucinations</text>
+
+    <rect x="15" y="260" width="170" height="35" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="100" y="282" font-size="11" font-weight="600" fill="#38bdf8" text-anchor="middle">React 19 SPA + PDF Export</text>
+  </g>
+</svg>

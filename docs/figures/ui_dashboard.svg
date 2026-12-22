@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 540" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <rect width="950" height="540" fill="#0f172a"/>
+  <rect width="950" height="50" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="25" y="32" font-size="16" font-weight="700" fill="#38bdf8">SupplyMind AI</text>
+  <text x="150" y="31" font-size="12" fill="#94a3b8">Dashboard</text>
+  <text x="235" y="31" font-size="12" fill="#f1f5f9" font-weight="600">Documents</text>
+  <text x="320" y="31" font-size="12" fill="#94a3b8">Graph Explorer</text>
+  <text x="430" y="31" font-size="12" fill="#94a3b8">Procurement Copilot</text>
+  <text x="580" y="31" font-size="12" fill="#94a3b8">Warehouses</text>
+  <rect x="830" y="12" width="95" height="26" rx="4" fill="#0284c7"/>
+  <text x="877" y="29" font-size="11" font-weight="600" fill="#fff" text-anchor="middle">Manager View</text>
+
+  <g transform="translate(25, 70)">
+    <rect width="210" height="85" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" font-size="11" font-weight="600" fill="#94a3b8">TOTAL PROCUREMENT SPEND</text>
+    <text x="15" y="58" font-size="22" font-weight="700" fill="#38bdf8">$4,285,910</text>
+    <text x="15" y="75" font-size="10" fill="#34d399">↑ 12.4% vs last quarter</text>
+  </g>
+
+  <g transform="translate(255, 70)">
+    <rect width="210" height="85" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" font-size="11" font-weight="600" fill="#94a3b8">ACTIVE PURCHASE ORDERS</text>
+    <text x="15" y="58" font-size="22" font-weight="700" fill="#818cf8">148 Orders</text>
+    <text x="15" y="75" font-size="10" fill="#94a3b8">32 In Transit / 11 Pending Approval</text>
+  </g>
+
+  <g transform="translate(485, 70)">
+    <rect width="210" height="85" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" font-size="11" font-weight="600" fill="#94a3b8">INVOICE MATCH RATE (3-WAY)</text>
+    <text x="15" y="58" font-size="22" font-weight="700" fill="#34d399">98.4%</text>
+    <text x="15" y="75" font-size="10" fill="#34d399">Verified against PO &amp; Shipping Slips</text>
+  </g>
+
+  <g transform="translate(715, 70)">
+    <rect width="210" height="85" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="28" font-size="11" font-weight="600" fill="#94a3b8">CONNECTED KNOWLEDGE NODES</text>
+    <text x="15" y="58" font-size="22" font-weight="700" fill="#fbbf24">18,492</text>
+    <text x="15" y="75" font-size="10" fill="#94a3b8">Indexed across Neo4j Property Graph</text>
+  </g>
+
+  <g transform="translate(25, 175)">
+    <rect width="530" height="340" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="32" font-size="14" font-weight="700" fill="#f8fafc">Spend Distribution by Primary Supplier</text>
+    
+    <text x="20" y="75" font-size="12" fill="#cbd5e1">Apex Logistics Inc.</text>
+    <rect x="160" y="63" width="280" height="16" rx="3" fill="#38bdf8"/>
+    <text x="450" y="75" font-size="11" font-weight="600" fill="#94a3b8">$1,420,000</text>
+
+    <text x="20" y="115" font-size="12" fill="#cbd5e1">Global Microtronics</text>
+    <rect x="160" y="103" width="220" height="16" rx="3" fill="#818cf8"/>
+    <text x="390" y="115" font-size="11" font-weight="600" fill="#94a3b8">$1,110,500</text>
+
+    <text x="20" y="155" font-size="12" fill="#cbd5e1">Pacific Industrial Corp</text>
+    <rect x="160" y="143" width="160" height="16" rx="3" fill="#34d399"/>
+    <text x="330" y="155" font-size="11" font-weight="600" fill="#94a3b8">$810,200</text>
+
+    <text x="20" y="195" font-size="12" fill="#cbd5e1">Shenzhen FastTech</text>
+    <rect x="160" y="183" width="110" height="16" rx="3" fill="#fbbf24"/>
+    <text x="280" y="195" font-size="11" font-weight="600" fill="#94a3b8">$540,800</text>
+
+    <text x="20" y="235" font-size="12" fill="#cbd5e1">EuroFreight Express</text>
+    <rect x="160" y="223" width="80" height="16" rx="3" fill="#f43f5e"/>
+    <text x="250" y="235" font-size="11" font-weight="600" fill="#94a3b8">$404,410</text>
+
+    <line x1="20" y1="270" x2="510" y2="270" stroke="#334155"/>
+    <text x="20" y="300" font-size="11" fill="#94a3b8">Active Suppliers: 42 | Open Disputes: 0 | Auto-reconciled: 94.6%</text>
+  </g>
+
+  <g transform="translate(575, 175)">
+    <rect width="350" height="340" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="32" font-size="14" font-weight="700" fill="#f8fafc">Live Ingestion &amp; Audit Feed</text>
+    
+    <g transform="translate(20, 60)">
+      <circle cx="8" cy="12" r="5" fill="#34d399"/>
+      <text x="22" y="12" font-size="11" font-weight="600" fill="#f1f5f9">INV-2026-9011 Matched</text>
+      <text x="22" y="26" font-size="10" fill="#94a3b8">Linked to PO-88301 &amp; BOL-4412 • 2m ago</text>
+    </g>
+
+    <g transform="translate(20, 110)">
+      <circle cx="8" cy="12" r="5" fill="#38bdf8"/>
+      <text x="22" y="12" font-size="11" font-weight="600" fill="#f1f5f9">New OCR Batch Processed</text>
+      <text x="22" y="26" font-size="10" fill="#94a3b8">12 Scanned receipts converted via Tesseract</text>
+    </g>
+
+    <g transform="translate(20, 160)">
+      <circle cx="8" cy="12" r="5" fill="#fbbf24"/>
+      <text x="22" y="12" font-size="11" font-weight="600" fill="#f1f5f9">Warehouse Shelf Re-allocation</text>
+      <text x="22" y="26" font-size="10" fill="#94a3b8">SKU-491 moved to Shelf B-14 (Hub Chicago)</text>
+    </g>
+
+    <g transform="translate(20, 210)">
+      <circle cx="8" cy="12" r="5" fill="#818cf8"/>
+      <text x="22" y="12" font-size="11" font-weight="600" fill="#f1f5f9">Neo4j Graph Topology Synced</text>
+      <text x="22" y="26" font-size="10" fill="#94a3b8">148 new entity relationships instantiated</text>
+    </g>
+
+    <rect x="20" y="280" width="310" height="35" rx="6" fill="#0284c7"/>
+    <text x="175" y="302" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Download Compliance Audit PDF</text>
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 480" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <rect width="950" height="480" fill="#0b1120"/>
+  <text x="475" y="38" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">SUPPLY CHAIN KNOWLEDGE GRAPH METAMODEL (NEO4J LPG SCHEMA)</text>
+
+  <g transform="translate(80, 180)">
+    <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+    <text x="50" y="48" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">:Supplier</text>
+    <text x="50" y="64" font-size="9" fill="#94a3b8" text-anchor="middle">name, taxId, rating</text>
+  </g>
+
+  <g transform="translate(280, 80)">
+    <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#818cf8" stroke-width="3"/>
+    <text x="50" y="48" font-size="12" font-weight="700" fill="#818cf8" text-anchor="middle">:PurchaseOrder</text>
+    <text x="50" y="64" font-size="9" fill="#94a3b8" text-anchor="middle">poNumber, total</text>
+  </g>
+
+  <path d="M 285 110 L 175 190" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="175,190 182,185 186,192" fill="#818cf8"/>
+  <text x="210" y="145" font-size="10" font-weight="600" fill="#c7d2fe" transform="rotate(-33 210 145)">[:ISSUED_TO]</text>
+
+  <g transform="translate(280, 280)">
+    <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+    <text x="50" y="48" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="middle">:Invoice</text>
+    <text x="50" y="64" font-size="9" fill="#94a3b8" text-anchor="middle">invNumber, total</text>
+  </g>
+
+  <path d="M 175 240 L 285 300" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="285,300 277,296 280,305" fill="#fbbf24"/>
+  <text x="210" y="280" font-size="10" font-weight="600" fill="#fde68a" transform="rotate(27 210 280)">[:ISSUED]</text>
+
+  <path d="M 330 280 L 330 175" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="330,175 326,183 334,183" fill="#34d399"/>
+  <text x="340" y="230" font-size="10" font-weight="700" fill="#6ee7b7">[:FULFILLS]</text>
+
+  <g transform="translate(480, 180)">
+    <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+    <text x="50" y="48" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">:Product</text>
+    <text x="50" y="64" font-size="9" fill="#94a3b8" text-anchor="middle">sku, name, cost</text>
+  </g>
+
+  <path d="M 370 120 L 485 195" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="485,195 476,194 481,187" fill="#818cf8"/>
+  <text x="435" y="145" font-size="10" font-weight="600" fill="#c7d2fe" transform="rotate(33 435 145)">[:CONTAINS]</text>
+
+  <g transform="translate(480, 340)">
+    <circle cx="50" cy="50" r="45" fill="#1e293b" stroke="#f43f5e" stroke-width="3"/>
+    <text x="50" y="48" font-size="13" font-weight="700" fill="#f43f5e" text-anchor="middle">:Shipment</text>
+    <text x="50" y="64" font-size="9" fill="#94a3b8" text-anchor="middle">carrier, tracking</text>
+  </g>
+
+  <path d="M 530 340 L 530 275" stroke="#f43f5e" stroke-width="2"/>
+  <polygon points="530,275 526,283 534,283" fill="#f43f5e"/>
+  <text x="540" y="310" font-size="10" font-weight="600" fill="#fca5a5">[:TRANSPORTS]</text>
+
+  <g transform="translate(680, 80)">
+    <circle cx="45" cy="45" r="40" fill="#1e293b" stroke="#0ea5e9" stroke-width="2.5"/>
+    <text x="45" y="42" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">:Warehouse</text>
+    <text x="45" y="56" font-size="8" fill="#94a3b8" text-anchor="middle">code, name</text>
+  </g>
+
+  <g transform="translate(680, 200)">
+    <circle cx="45" cy="45" r="38" fill="#1e293b" stroke="#0ea5e9" stroke-width="2"/>
+    <text x="45" y="42" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">:Zone / :Rack</text>
+    <text x="45" y="56" font-size="8" fill="#94a3b8" text-anchor="middle">zoneCode, rackId</text>
+  </g>
+
+  <g transform="translate(680, 320)">
+    <circle cx="45" cy="45" r="38" fill="#1e293b" stroke="#0ea5e9" stroke-width="2"/>
+    <text x="45" y="42" font-size="11" font-weight="700" fill="#38bdf8" text-anchor="middle">:Shelf / :Bin</text>
+    <text x="45" y="56" font-size="8" fill="#94a3b8" text-anchor="middle">shelfId, binCode</text>
+  </g>
+
+  <path d="M 725 320 L 725 280" stroke="#0ea5e9" stroke-width="2"/>
+  <polygon points="725,280 721,288 729,288" fill="#0ea5e9"/>
+  <text x="735" y="305" font-size="9" fill="#7dd3fc">[:PART_OF]</text>
+
+  <path d="M 725 200 L 725 165" stroke="#0ea5e9" stroke-width="2"/>
+  <polygon points="725,165 721,173 729,173" fill="#0ea5e9"/>
+  <text x="735" y="185" font-size="9" fill="#7dd3fc">[:LOCATED_IN]</text>
+
+  <path d="M 570 230 L 685 340" stroke="#34d399" stroke-width="2"/>
+  <polygon points="685,340 677,338 682,331" fill="#34d399"/>
+  <text x="615" y="295" font-size="10" font-weight="600" fill="#6ee7b7" transform="rotate(40 615 295)">[:STORED_IN]</text>
+
+  <path d="M 570 380 L 700 160" stroke="#f43f5e" stroke-width="2"/>
+  <polygon points="700,160 691,165 696,173" fill="#f43f5e"/>
+  <text x="640" y="270" font-size="10" font-weight="600" fill="#fca5a5" transform="rotate(-58 640 270)">[:DELIVERED_TO]</text>
+</svg>

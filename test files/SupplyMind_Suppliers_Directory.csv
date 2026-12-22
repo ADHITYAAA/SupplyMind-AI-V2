@@ -1,0 +1,4 @@
+Supplier ID,Supplier Name,GST,Email,Phone,City,Country,Vendor Code
+SUP-001,ABC Industrial Supplies,33ABCDE1234F1Z5,sales@abcindustrial.com,+91-9876543210,Coimbatore,India,VEND-1001
+SUP-002,Granite Peak Suppliers,29XYZAB5678C1Z2,orders@granitepeak.com,+91-9123456780,Bangalore,India,VEND-1002
+SUP-003,Prime Metals Corporation,27AAAAA0000A1Z5,contact@primemetals.com,+91-9988776655,Mumbai,India,VEND-1003

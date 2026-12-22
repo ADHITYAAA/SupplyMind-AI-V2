@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 480" width="100%" height="100%" style="background:#0f172a; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <rect width="950" height="480" fill="#0b1120"/>
+  <text x="475" y="38" font-size="20" font-weight="700" fill="#f8fafc" text-anchor="middle">FIGURE 6.3: ACCURACY GAINS &amp; HALLUCINATION SUPPRESSION</text>
+
+  <rect x="280" y="65" width="20" height="14" fill="#64748b" rx="2"/>
+  <text x="310" y="77" font-size="12" fill="#cbd5e1">Baseline Vector-Only RAG</text>
+
+  <rect x="520" y="65" width="20" height="14" fill="#3b82f6" rx="2"/>
+  <text x="550" y="77" font-size="12" fill="#cbd5e1">SupplyMind AI Hybrid GraphRAG</text>
+
+  <line x1="100" y1="400" x2="880" y2="400" stroke="#475569" stroke-width="2"/>
+  <line x1="100" y1="400" x2="100" y2="110" stroke="#475569" stroke-width="2"/>
+
+  <text x="85" y="405" font-size="11" fill="#94a3b8" text-anchor="end">0%</text>
+  <text x="85" y="330" font-size="11" fill="#94a3b8" text-anchor="end">25%</text>
+  <line x1="95" y1="327" x2="880" y2="327" stroke="#334155" stroke-dasharray="3,3"/>
+  <text x="85" y="255" font-size="11" fill="#94a3b8" text-anchor="end">50%</text>
+  <line x1="95" y1="255" x2="880" y2="255" stroke="#334155" stroke-dasharray="3,3"/>
+  <text x="85" y="180" font-size="11" fill="#94a3b8" text-anchor="end">75%</text>
+  <line x1="95" y1="182" x2="880" y2="182" stroke="#334155" stroke-dasharray="3,3"/>
+  <text x="85" y="115" font-size="11" fill="#94a3b8" text-anchor="end">100%</text>
+
+  <!-- Metric 1: Retrieval Precision -->
+  <rect x="140" y="193" width="45" height="207" fill="#64748b" rx="4"/>
+  <text x="162" y="183" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">71.4%</text>
+  <rect x="190" y="126" width="45" height="274" fill="#3b82f6" rx="4"/>
+  <text x="212" y="116" font-size="11" font-weight="600" fill="#93c5fd" text-anchor="middle">94.6%</text>
+  <text x="187" y="425" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">Retrieval Precision</text>
+
+  <!-- Metric 2: Multi-Hop Relational Acc -->
+  <rect x="320" y="277" width="45" height="123" fill="#64748b" rx="4"/>
+  <text x="342" y="267" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">42.5%</text>
+  <rect x="370" y="121" width="45" height="279" fill="#10b981" rx="4"/>
+  <text x="392" y="111" font-size="11" font-weight="600" fill="#6ee7b7" text-anchor="middle">96.2%</text>
+  <text x="367" y="425" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">Multi-Hop Accuracy</text>
+
+  <!-- Metric 3: Aggregate Spend Math Acc -->
+  <rect x="500" y="348" width="45" height="52" fill="#64748b" rx="4"/>
+  <text x="522" y="338" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">18.0%</text>
+  <rect x="550" y="112" width="45" height="288" fill="#f59e0b" rx="4"/>
+  <text x="572" y="102" font-size="11" font-weight="600" fill="#fde047" text-anchor="middle">99.5%</text>
+  <text x="547" y="425" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">Spend Math Accuracy</text>
+
+  <!-- Metric 4: Hallucination Rate -->
+  <rect x="680" y="334" width="45" height="66" fill="#ef4444" rx="4"/>
+  <text x="702" y="324" font-size="11" font-weight="600" fill="#fca5a5" text-anchor="middle">22.8%</text>
+  <rect x="730" y="396" width="45" height="4" fill="#22c55e" rx="2"/>
+  <text x="752" y="388" font-size="11" font-weight="600" fill="#86efac" text-anchor="middle">1.2%</text>
+  <text x="727" y="425" font-size="11" font-weight="600" fill="#f8fafc" text-anchor="middle">Hallucination Rate (↓)</text>
+
+  <text x="475" y="460" font-size="11" fill="#94a3b8" text-anchor="middle">Deterministic Query Routing &amp; Neo4j Provenance Expansion virtually eliminate hallucinations in enterprise finance</text>
+</svg>

@@ -1,0 +1,7 @@
+Product ID,Product,Category,Warehouse ID,Warehouse,Rack,Shelf,Quantity,Unit Price
+PRD-1001,Steel Bolts,Hardware,WH-001,Central Warehouse,R1,S1,120,50
+PRD-1002,Industrial Bearings,Mechanical,WH-001,Central Warehouse,R1,S2,35,750
+PRD-1003,Safety Gloves,Safety,WH-001,Central Warehouse,R2,S1,80,120
+PRD-1004,Brass Valves,Plumbing,WH-001,Central Warehouse,R2,S2,45,320
+PRD-1005,Hydraulic Pumps,Machinery,WH-001,Central Warehouse,R3,S1,15,4500
+PRD-1006,Copper Pipes,Plumbing,WH-001,Central Warehouse,R3,S2,90,850
